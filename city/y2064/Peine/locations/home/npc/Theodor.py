@@ -5,6 +5,16 @@ from gdo.shadowdogs.npcs.TalkingNPC import TalkingNPC
 
 
 class Theodor(TalkingNPC):
+    """
+    Simon.
+    Einer meiner besten Freunde damals.
+    Hat mich immer freigehalten und nie was verlangt.
+    Natürlich habe ich mit ihm auch alles geteilt.
+    Zum Beispiel die Vorliebe für Computerspiele.
+    Dune2 auf dem Amiga, Playstation u.m.
+    Wir haben uns auch immer ganz schön berauscht.
+    Drogen machten mir immer Spaß. Vor allem Alkohol oder Hash.
+    """
 
     def sd_quest(self) -> type[SD_Quest]|None:
         return Purse

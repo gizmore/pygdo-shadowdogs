@@ -5,6 +5,9 @@ from gdo.shadowdogs.npcs.TalkingMob import TalkingMob
 
 
 class Thomas(TalkingMob):
+    """
+    Huhu
+    """
 
     def sd_quest(self) -> 'type[SD_Quest]|None':
         return Buds

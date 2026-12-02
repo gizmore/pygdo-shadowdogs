@@ -5,6 +5,12 @@ from gdo.shadowdogs.npcs.TalkingNPC import TalkingNPC
 
 
 class Mom(TalkingNPC):
+    """
+    Meine Mom.
+    I-wie schon immer ein bisschen gegen Olli gewesen,
+    hat sie ihn aber i-wie doch auch gern.
+    Olli und ich waren die dicksten Freunde, und meine Mutter wusste das diese Freundschaft niemals zu trennen wäre.
+    """
 
     def sd_quest(self) -> type[SD_Quest] | None:
         from gdo.shadowdogs.city.y2064.Peine.locations.home.quest.Buds import Buds

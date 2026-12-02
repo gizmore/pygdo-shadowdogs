@@ -17,7 +17,11 @@ if TYPE_CHECKING:
     from gdo.shadowdogs.SD_Player import SD_Player
 
 class Home(Bedroom,Location):
-
+    """
+    Hier habe ich vllt. 5 Jahre mit meiner Mutter, meinem Bruder, Olli(Lazer) und ab und zu auch Teo(Simon) gelebt.
+    Der Freund meiner Mutter hieß Thomas. Er war sportlich, und ein umgänglicher Party-Mensch (meistens) :)
+    Woltorfer Straße 89.
+    """
     GIVING: str = 'Jeans,Shoes,12xNuyen,ArmyLetter,Bottle'
 
     NPCS: list['type[TalkingNPC]'] = [

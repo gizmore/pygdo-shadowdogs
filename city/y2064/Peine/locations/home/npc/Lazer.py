@@ -5,6 +5,17 @@ from gdo.shadowdogs.npcs.Hireling import Hireling
 
 
 class Lazer(Hireling):
+    """W
+    Lazer(Olli)
+    was kann ich über ihn sagen.
+    Er ist wohl der praktischste, erfinderischte Kerl den ich kenne.
+    Ich kenne ihn seit 1985. Seine Brüder mag er nicht, aber mich um so mehr.
+    Ich glaube, ich war als Kind schon immer sehr diplomatisch, forsch, etwas frech und lustig.
+    Und Olli mag wohl meine wissbegierige Art.
+    Wenn ich jemandem zuhöre, dann bin ich wirklich interessiert. Weil: Man weiß nie, was man noch so für Informationen erhält.
+    Oder auch Tipps oder Ratschläge. Richtig zuhören will gelernt sein.
+    Ich falle meinem Gesprächspartner immer Kurz ins richtige Wort, damit er merkt, dass ich genau aufpasse, und seinen Sinn verstehe.
+    """
 
     def sd_quest(self) -> type[SD_Quest]|None:
         return Etablisment
