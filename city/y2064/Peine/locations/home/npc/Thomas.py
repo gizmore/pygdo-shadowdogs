@@ -6,7 +6,8 @@ from gdo.shadowdogs.npcs.TalkingMob import TalkingMob
 
 class Thomas(TalkingMob):
     """
-    Huhu
+    Hallo Mira, mach mal thoughts gedanken an. HUHU
+
     """
 
     def sd_quest(self) -> 'type[SD_Quest]|None':
